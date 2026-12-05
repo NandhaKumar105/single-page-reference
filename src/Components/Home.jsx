@@ -1,20 +1,36 @@
 function Home() {
   return (
-    <header>
-    <nav>
-        {/* <a href="#home" className="logo">NK<span>.</span></a> */}
+    <>
 
-        <ul>
-          <li><a href="#bike">Bike</a></li>
-          <li><a href="#cricket">Cricket</a></li>
-          <li><a href="#gym">Gym</a></li>
-          <li><a href="#photography">Photography</a></li>
-        </ul>
+    <section className="passion-section">
+     <div className="section-number">00 / THE HOME</div>
 
-        {/* <a href="#about" className="nav-btn">About Me ↗</a> */}
-      </nav>
-      </header>
-  );
+      <div className="section-content">
+        <p className="subtitle">RANDOM CONTENT</p>
+
+        <h2>
+          HOME
+        </h2>
+
+        <p>
+          It's not just about the destination; it's about the
+          journey. The roar of the engine, the wind in my face,
+          and the freedom of an open road make every ride
+          an unforgettable experience.
+        </p>
+
+        <p>
+          Every mile has a story. Every ride creates a memory.
+        </p>
+        </div>
+        </section>
+    
+    
+    </>
+  
+   
+    
+  )
 }
 
 export default Home;

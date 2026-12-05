@@ -5,12 +5,14 @@ import Bike from './Components/Bike'
 import Cricket from './Components/Cricket'
 import Gym from './Components/Gym'
 import Photography from './Components/Photography'
+import Nav from './Components/Nav'
 
 function App() {
   
 
   return (
     <>
+    <Nav/>
     <Home />
     <Bike/>
     <Cricket/>
